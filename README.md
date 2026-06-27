@@ -7,7 +7,7 @@ This project analyzes Apple (AAPL) historical stock data using Python. It includ
 
 ## 📂 Dataset
 - Source: Kaggle (Apple Historical Stock Data)
-- File: AAPL.csv
+- File: HistoricalQuotes.csv
 
 ---
 
